@@ -1,6 +1,7 @@
 # IT 공모전 실시간 알림 repo 제작
 ### 필수
 - [ ] 공모전 사이트 조사
+- [ ] Github 공부
 - [ ] Github 연동 방법 공부: Issue에 공모전 리스트 올릴 예정
 - [ ] Github Action 사용법 공부
 - [ ] python 문법 + crawling 방법 공부(beatifulsoup4)
